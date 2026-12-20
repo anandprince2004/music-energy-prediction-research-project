@@ -32,7 +32,7 @@ This project leverages machine learning to analyze a primary dataset of daily ha
 
 Click to view the paper!
 <div align="center">
-  <a href="https://drive.google.com/file/d/15wEtAX5NjMFcviXbTKdx-_T6IBbCeFQE/view?usp=drive_link">
+  <a href="https://drive.google.com/file/d/1HqUdDSUtQ-nwRK_L3vrRLcnfxMY86W-U/view?usp=drive_link">
     <img src="assets/research_paper.jpg" alt="Click to Watch" style="width:100%;">
   </a>
 </div>
